@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Bienvenido</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: {{ bg_color }};
+    }
+    .panel {
+      background: rgba(255,255,255,0.85);
+      padding: 20px;
+      border-radius: 8px;
+      display: inline-block;
+      margin: 60px auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="panel">
+    <h1>Bienvenido, {{ username }}</h1>
+    <p>Color de fondo: {{ bg_color }}</p>
+    <p><a href="{{ url_for('logout') }}">Cerrar sesión</a></p>
+  </div>
+</body>
+</html>
